@@ -1,7 +1,7 @@
 '''
 1. Phân tích lỗi
     1.1. Việc gán trực tiếp order_table1.total_amount = 0 từ bên ngoài đang vi phạm tính chất cốt lõi nào?
-        Vi phạm tính Đóng gói
+        Vi phạm tính Đóng gói vì total_amount có thể bị sửa ở bên ngoài
 
     1.2. Để ngăn chặn việc truy cập và gán giá trị tự do từ bên ngoài, ta cần đổi tên thuộc tính total_amount thành gì để kích hoạt cơ chế Name Mangling trong Python?
         Đổi thành self.__total_amount
