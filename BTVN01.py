@@ -36,7 +36,7 @@ class CoffeeOrder:
 
     # Tính tổng tiền khách phải trả (đã cộng VAT)
     def calculate_final_bill(self):
-        return self.total_amount * (1 + self.vat_rate)
+        return self.total_amount + (self.total_amount * self.vat_rate)
 
     # Lỗ hổng 2: Dùng Instance Method để thay đổi Class Attribute
     @classmethod
